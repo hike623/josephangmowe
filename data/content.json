@@ -1,0 +1,224 @@
+{
+  "updated": "",
+  "site": {
+    "serviceTime": "Sundays, 7:30 AM",
+    "workersPrayer": "Sundays, 7:15 AM",
+    "bibleStudy": "Tuesdays, online on the church WhatsApp group",
+    "prayerMeeting": "Thursdays, 5:30 PM, in the church",
+    "nightVigil": "Held quarterly",
+    "venue": "Except God School premises, opposite Eva Best Stores, Mowe-Ofada Road, Ogun State",
+    "address": "Except God School premises, opposite Eva Best Stores, Mowe-Ofada Road, Ogun State",
+    "phone": "07035988372, 08101069734",
+    "whatsapp": "",
+    "email": "st.josephanglicanchurch@gmail.com",
+    "facebook": "",
+    "facebookName": "St. Joseph Mowe",
+    "instagram": "",
+    "youtube": "",
+    "mapEmbed": "",
+    "accountName": "St. Joseph’s Anglican Church, Mowe",
+    "bank": "First Bank plc",
+    "accountNumber": "2033434083",
+    "welfareName": "St. Joseph Anglican Church Mowe – welfare",
+    "welfareBank": "Access Bank",
+    "welfareNumber": "1853178885"
+  },
+  "pages": {
+    "vicarMessage": "",
+    "vicarProfile": "The Rev’d Samson Oluwatoyin Bamidele is a devoted minister of the Gospel, teacher of God’s Word and passionate advocate of prayer. An Ekiti-born man, his academic journey reflects a deep commitment to Christian scholarship and spiritual formation.\n\nHe has been happily married for over a decade and is blessed with three wonderful children. Together with his family, he remains committed to Christian service, godly leadership and the advancement of God’s kingdom.",
+    "vicarQualifications": "Diploma in Religious Studies, University of Ibadan\nBachelor’s Degree in Theology, Immanuel College of Theology, Samonda, Ibadan\nBachelor of Arts in Religious Studies, Ajayi Crowther University, Oyo\nMaster of Theology, Crowther Graduate Theological Seminary, Abeokuta",
+    "started": "It started as a chapel, and today it stands in the status of a parish.\n\nIt was founded in 2018 by God, through the family of Engr. Sola and Mrs. Titilayo Falade, in honour and recognition of the late Ven. Joseph Falade.",
+    "founded": "22 July 2018"
+  },
+  "building": {
+    "percent": null,
+    "stages": [
+      {
+        "title": "Land and sod turning",
+        "text": "A plot for the permanent site was acquired in 2023. The Lord Bishop turned the sod on 15 July 2023.",
+        "status": "done"
+      },
+      {
+        "title": "Foundation",
+        "text": "The building officially began in 2024.",
+        "status": "done"
+      },
+      {
+        "title": "First two galleries",
+        "text": "The first two galleries (floors) have been completed.",
+        "status": "done"
+      },
+      {
+        "title": "Roofing",
+        "text": "The building is now at roofing level.",
+        "status": "now"
+      },
+      {
+        "title": "Completion and dedication",
+        "text": "We trust God for completion and dedication very soon.",
+        "status": "todo"
+      }
+    ]
+  },
+  "announcements": [
+    {
+      "id": "a1",
+      "title": "Church website and first annual calendar",
+      "date": "",
+      "text": "Our church website and our first annual calendar are being finalised. We trust God to launch them before 31 December.",
+      "pinned": true
+    }
+  ],
+  "events": [],
+  "sermons": [],
+  "photos": [
+    {
+      "src": "assets/gallery/site-08.jpg",
+      "caption": "Block work with scaffolding, November 2025"
+    },
+    {
+      "src": "assets/gallery/site-07.jpg",
+      "caption": "Walls rising, November 2025"
+    },
+    {
+      "src": "assets/gallery/site-01.jpg",
+      "caption": "Ground floor blockwork"
+    },
+    {
+      "src": "assets/gallery/site-02.jpg",
+      "caption": "Ground floor walls on site"
+    },
+    {
+      "src": "assets/gallery/site-04.jpg",
+      "caption": "Upper floor walls, August 2026"
+    },
+    {
+      "src": "assets/gallery/site-05.jpg",
+      "caption": "The building taking shape, August 2026"
+    },
+    {
+      "src": "assets/gallery/site-06.jpg",
+      "caption": "Upper floor openings, August 2026"
+    },
+    {
+      "src": "assets/gallery/site-03.jpg",
+      "caption": "Roof timber framing, November 2026"
+    }
+  ],
+  "ministries": [
+    {
+      "id": "m0",
+      "title": "Office of the Vicar",
+      "text": "The spiritual lead of the church.",
+      "leader": "Rev’d Samson O. Bamidele",
+      "meets": ""
+    },
+    {
+      "id": "m1",
+      "title": "Lay Readers",
+      "text": "Lay readers serving the parish.",
+      "leader": "Mrs. Morayo Ako, Mrs. Titilayo Falade and Engr. Adebayo Ogunseiye",
+      "meets": ""
+    },
+    {
+      "id": "m2",
+      "title": "Women Organization",
+      "text": "The women’s organization of the parish.",
+      "leader": "Mrs. Kehinde Bamidele",
+      "meets": ""
+    },
+    {
+      "id": "m3",
+      "title": "Men’s Fellowship",
+      "text": "Brothers growing together in faith.",
+      "leader": "Mr. Chibuzu Okeke",
+      "meets": ""
+    },
+    {
+      "id": "m4",
+      "title": "Choir",
+      "text": "Leading the parish in praise and worship.",
+      "leader": "Pa Gbadegbo (Organist and Choirmaster)",
+      "meets": ""
+    },
+    {
+      "id": "m5",
+      "title": "Youth Ministry",
+      "text": "The young people of the parish.",
+      "leader": "Mr. Olusegun Gabriel (Youth President)",
+      "meets": ""
+    },
+    {
+      "id": "m6",
+      "title": "Welfare Unit",
+      "text": "Caring for the needs of the church family.",
+      "leader": "Mr. Stanley Ezumezu (Chairman)",
+      "meets": ""
+    },
+    {
+      "id": "m7",
+      "title": "Boys and Girls Brigade",
+      "text": "Training boys and girls in discipline and service.",
+      "leader": "Mr. Johnson Adeleye",
+      "meets": ""
+    }
+  ],
+  "history": [
+    {
+      "when": "22 July 2018",
+      "title": "The chapel begins",
+      "text": "To the glory of God, St. Joseph’s Anglican Church, Mowe, began as an Anglican chapel at Except God Schools, Mowe, under the spiritual leadership of the Diocesan Bishop, the Rt. Rev’d Samuel Oludele Ogundeji. It began within the Mowe Archdeaconry, during the tenure of the Ven. Dr. Isaiah O. Olayeni, then Archdeacon of Mowe and Vicar of St. Matthew’s Anglican Church, Mowe. The first service was conducted by the Archdeacon.",
+      "more": "Those present at the first service: the Ven. Dr. I. O. Olayeni (Archdeacon), Mrs. Olayeni, Engr. Sola Falade, Mrs. Titilayo Falade, Falade Oluwadunsi, Falade Oluwateniola, Falade AnjolaJesu, Ashaolu Babatunde, Mr. Oludele Emmanuel, Ibeh Chiedozie, Mrs. Tachere Mercy, Pastor Olawepo Samuel, Mr. Omotayo Omolade, Mrs. Omotayo Grace, Master Omotayo Peculiar, Mr. Ademusan Taiwo and Bro. Jonas Okeke.",
+      "id": "h0"
+    },
+    {
+      "when": "18 July 2018",
+      "title": "Named St. Joseph’s",
+      "text": "In recognition and honour of the late Ven. Joseph Ojo Aderiye Falade, father of Engr. Olusola Falade, the chapel was officially named St. Joseph’s Anglican Church, Mowe, by the Lord Bishop, the Rt. Rev’d Samuel O. Ogundeji. The naming took place during the official dedication of Except God Schools, Mowe.",
+      "more": "",
+      "id": "h1"
+    },
+    {
+      "when": "4 August 2019",
+      "title": "The first Vicar",
+      "text": "The Rev. (now Canon) Adesina Oyekanmi was transferred to the church as its first Vicar. To the glory of God, the church experienced remarkable growth, both spiritually and numerically, under his leadership.",
+      "more": "",
+      "id": "h2"
+    },
+    {
+      "when": "2023",
+      "title": "A permanent site",
+      "text": "The church acquired a plot of land for its permanent site, at an initial cost of ₦9,000,000. A further ₦1,000,000 was paid to the family and ₦1,000,000 was spent on documentation, bringing the total expenditure to ₦11,000,000.",
+      "more": "",
+      "id": "h3"
+    },
+    {
+      "when": "15 July 2023",
+      "title": "Turning of the sod",
+      "text": "The turning of the sod at the permanent site was performed by the Lord Bishop, the Rt. Rev’d Samuel O. Ogundeji. The Archdeacon, the Ven. Julius Olanrewaju, the Ven. Dr. Peter Ayoade, the Vicar, the Rev. Adesina Oyekanmi, and many members of the church were present.",
+      "more": "Those present: the Diocesan Bishop; the Archdeacon, the Ven. Julius Olanrewaju; the Ven. Dr. Peter Ayoade; the Vicar, the Rev. Adesina Oyekanmi, and his wife, Mrs. Kehinde Oyekanmi; Engr. Sola Falade; Mrs. Titilayo Falade; Mr. Stanley Ezumezu; Mrs. Josephine Ezumezu; Mr. Adekunle Adetujoye; Mrs. Dupe Akinwande; Mama Grace Oluwakoya; Mrs. Josephine Ibitoye; Mrs. Ogunseiye; Mr. and Mrs. Orji; Mrs. Grace Omotayo; Mr. and Mrs. Nwaka; Bro. Sola Enoch; Mr. Johnson Akintuyi; Mr. and Mrs. Akindolie; Mrs. Olabiyi; Mrs. Ajibo; Rev. Ayodji (now in Lagos South West Diocese); Rev. David Egbedeyi (Bishop’s Chaplain); and Bro. Pelumi Folorunso.",
+      "id": "h4"
+    },
+    {
+      "when": "5 August 2023",
+      "title": "The second Vicar",
+      "text": "The Rev’d Samson O. Bamidele was transferred to St. Joseph’s Anglican Church, Mowe, as its second Vicar, a position he continues to hold to date.",
+      "more": "",
+      "id": "h5"
+    },
+    {
+      "when": "2024",
+      "title": "The building begins",
+      "text": "The church building officially began in 2024. Through God’s grace and the successive leadership of Rev. Samson and Mrs. Kehinde Bamidele, the building has progressed from the foundation, completed its first two galleries and is now at roofing level. We trust God for completion and dedication very soon.",
+      "more": "",
+      "id": "h6"
+    },
+    {
+      "when": "Today",
+      "title": "Marching forward",
+      "text": "The church continues to move forward in faith, witnessing God’s grace, favour and faithfulness. In a bid to globalize our evangelism, the church website and our first annual calendar are in progress, and we trust God to launch them before 31 December. Indeed, the church is marching forward, and the gates of hell shall not prevail against it (Matthew 16:18). To God alone be all the glory!",
+      "more": "",
+      "id": "h7"
+    }
+  ]
+}

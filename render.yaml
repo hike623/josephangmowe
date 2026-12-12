@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: st-joseph-anglican-mowe
+    runtime: static
+    buildCommand: echo "Static site, nothing to build"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=86400
+      - path: /data/*
+        name: Cache-Control
+        value: no-cache
+      - path: /admin/*
+        name: X-Robots-Tag
+        value: noindex, nofollow
